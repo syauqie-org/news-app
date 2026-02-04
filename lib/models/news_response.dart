@@ -1,4 +1,4 @@
-import 'package:news_app_trpl_c/models/news_article.dart';
+import 'package:news_app/models/news_article.dart';
 
 class NewsResponse {
   NewsResponse({

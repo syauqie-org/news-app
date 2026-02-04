@@ -1,7 +1,7 @@
 import 'package:get/get.dart';
-import 'package:news_app_trpl_c/models/news_article.dart';
-import 'package:news_app_trpl_c/services/news_service.dart';
-import 'package:news_app_trpl_c/utils/constants.dart';
+import 'package:news_app/models/news_article.dart';
+import 'package:news_app/services/news_service.dart';
+import 'package:news_app/utils/constants.dart';
 
 class NewsController extends GetxController {
   final NewsService _newsService = NewsService();

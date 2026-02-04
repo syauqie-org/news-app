@@ -1,8 +1,8 @@
 import 'dart:convert';
 
 import 'package:http/http.dart' as http;
-import 'package:news_app_trpl_c/models/news_response.dart';
-import 'package:news_app_trpl_c/utils/constants.dart';
+import 'package:news_app/models/news_response.dart';
+import 'package:news_app/utils/constants.dart';
 
 class NewsService {
   static const String _baseUrl = Constants.baseUrl;

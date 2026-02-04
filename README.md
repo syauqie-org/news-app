@@ -1,4 +1,4 @@
-# news_app_trpl_c
+# news_app
 
 A new Flutter project.
 

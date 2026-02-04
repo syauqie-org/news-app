@@ -1,4 +1,4 @@
-package com.example.news_app_trpl_c
+package com.example.news_app
 
 import io.flutter.embedding.android.FlutterActivity
 

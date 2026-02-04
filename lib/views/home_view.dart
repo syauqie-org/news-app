@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:news_app_trpl_c/controllers/news_controller.dart';
-import 'package:news_app_trpl_c/routes/app_pages.dart';
-import 'package:news_app_trpl_c/widgets/category_chip.dart';
-import 'package:news_app_trpl_c/widgets/loading_shimmer.dart';
-import 'package:news_app_trpl_c/widgets/news_card.dart';
+import 'package:news_app/controllers/news_controller.dart';
+import 'package:news_app/routes/app_pages.dart';
+import 'package:news_app/widgets/category_chip.dart';
+import 'package:news_app/widgets/loading_shimmer.dart';
+import 'package:news_app/widgets/news_card.dart';
 
 class HomeView extends GetView<NewsController> {
   const HomeView({super.key});
